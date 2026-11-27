@@ -10,7 +10,7 @@ This repository is the **standalone submission for Part 1 (Midterm Drill)** of t
 
 | Deliverable | File Path | Description |
 | :--- | :--- | :--- |
-| **Database Diagram** | `diagram/` | Place your MySQL Workbench `.mwb` model and exported PNG/PDF EER diagram here (`Database -> Reverse Engineer -> harborwing_db`). Also documented via the Mermaid EER diagram below. |
+| **Database Diagram** | `diagram/harborwing_eer.mwb` & `diagram/harborwing_eer.png` | MySQL Workbench `.mwb` model and exported PNG image of the EER diagram (`harborwing_db`). Also documented via the Mermaid EER diagram below. |
 | **SQL Code (Schema)** | [`sql/01_schema.sql`](file:///c:/Users/rasci/OneDrive/Documents/MISSING%20ACTIVITIES/part1-harborwing-database/sql/01_schema.sql) | Creates `harborwing_db`, all 11 core InnoDB tables, primary keys, foreign keys, composite keys, `CHECK` validation constraints, indexes, and helper view. |
 | **SQL Code (Queries & Verification)** | [`sql/02_queries.sql`](file:///c:/Users/rasci/OneDrive/Documents/MISSING%20ACTIVITIES/part1-harborwing-database/sql/02_queries.sql) | Row-count verification query across all 11 tables + the 4 required Midterm example SQL queries. |
 | **SQL Code (Seed Dump)** | [`sql/03_seed_data.sql`](file:///c:/Users/rasci/OneDrive/Documents/MISSING%20ACTIVITIES/part1-harborwing-database/sql/03_seed_data.sql) | Pre-generated SQL insert script with 55–120 rows per table (fixed seed `20261127`). |
