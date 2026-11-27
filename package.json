@@ -1,0 +1,14 @@
+{
+  "name": "harborwing-part1-database",
+  "version": "1.0.0",
+  "description": "HarborWing Air - Part 1 (Midterm Drill): Relational Database Design & Faker Synthetic Data Generator",
+  "main": "seed.js",
+  "scripts": {
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.5.0",
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.12.0"
+  }
+}
